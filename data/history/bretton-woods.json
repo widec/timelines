@@ -1,0 +1,33 @@
+{
+  "title": "Timeline of the Bretton Woods Agreements",
+  "description": "A chronological overview of the 1944 Bretton Woods Conference and monetary system.",
+  "intro": "The Bretton Woods system established the rules for commercial and financial relations among major industrial states.",
+  "mermaid_title": "The Bretton Woods Monetary System (1941-1973)",
+  "tags": ["History", "Economics", "20th Century"],
+  "events": [
+    {
+      "year": "1941",
+      "date": "1941-08-14",
+      "short_label": "Atlantic Charter signed",
+      "title": "The Atlantic Charter",
+      "description": "US and UK outline post-war economic cooperation and free trade goals.",
+      "sub_timeline": ""
+    },
+    {
+      "year": "1944",
+      "date": "1944-07-01",
+      "short_label": "Bretton Woods Conference",
+      "title": "The Bretton Woods Conference",
+      "description": "730 delegates from 44 nations gather to create the IMF and World Bank.",
+      "sub_timeline": "bretton-woods-conference"
+    },
+    {
+      "year": "1971",
+      "date": "1971-08-15",
+      "short_label": "The Nixon Shock",
+      "title": "The Nixon Shock",
+      "description": "President Richard Nixon ends the direct convertibility of the US dollar to gold.",
+      "sub_timeline": "nixon-shock"
+    }
+  ]
+}
